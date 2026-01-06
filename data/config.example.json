@@ -1,0 +1,11 @@
+{
+  "currency": "USD",
+  "departure_airports": ["JFK", "EWR"],
+  "departure_day": "Thursday",
+  "destination_airports": ["BOS", "MIA", "LAX"],
+  "max_pairs": 10,
+  "max_return_time": "23:59",
+  "min_departure_time": "20:00",
+  "num_weekends": 4,
+  "return_day": "Sunday"
+}
